@@ -36,7 +36,7 @@ function App() {
             
             {/* Cambia dinámicamente de clase y texto según el estado */}
             <button 
-              className={btn ${inscripto ? 'btn-success' : ''}} 
+              className={`btn ${inscripto ? 'btn-success' : ''}`} 
               onClick={handleInscripcion}
               disabled={inscripto}
             >
@@ -46,7 +46,7 @@ function App() {
           
           <div className="hero-image">
             {/* Si el alumno se inscribe, la tarjeta o imagen reacciona al momento */}
-            <div className={visual-box ${inscripto ? 'visual-success' : ''}}>
+            <div className={`visual-box ${inscripto ? 'visual-success' : ''}`}>
               {inscripto ? (
                 <div className="success-message">
                   <h2>¡Felicidades! 🎉</h2>
